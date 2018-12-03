@@ -238,6 +238,9 @@ server on the same domain.
 See https://github.com/vector-im/vector-web/issues/1977 and
 https://developer.github.com/changes/2014-04-25-user-content-security for more details.
 
+
+Continue to `Configuring Synapse`
+
 Upgrading an existing Synapse
 =============================
 
@@ -246,4 +249,3 @@ Please check these instructions as upgrading may require extra steps for some
 versions of synapse.
 
 .. _UPGRADE.rst: UPGRADE.rst
-
