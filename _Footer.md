@@ -1,0 +1,1 @@
+Continue to [Configuring Synapse]()
